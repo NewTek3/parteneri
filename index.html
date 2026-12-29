@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Info24News — Căutăm parteneri / Looking for partners</title>
+<meta name="description" content="Info24News caută parteneri. Noi promovăm, detaliile se discută pe WhatsApp. Aplicații Android și Android TV: Player IPTV, VPN, GPS, Verificator Liste IPTV, NewsDating, InfoLauncher.">
+<style>
+:root{--navy:#070b24;--navy2:#0d1440;--purple:#7c3aed;--pink:#ec4899;--cyan:#22d3ee;--text:#f5f7ff;--muted:#b9c2e8;--card:rgba(255,255,255,.06);--border:rgba(255,255,255,.14);--green:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,rgba(236,72,153,.35),transparent 60%),radial-gradient(900px 700px at -10% 10%,rgba(124,58,237,.45),transparent 60%),linear-gradient(160deg,var(--navy),var(--navy2) 55%,#160a33);color:var(--text);min-height:100vh;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:rgba(7,11,36,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px;font-size:1.05rem}
+.globe{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#7dd3fc,#2563eb 45%,#1e1b4b 100%);display:grid;place-items:center;font-size:20px;box-shadow:0 0 24px rgba(34,211,238,.55);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.lang{display:flex;gap:6px;background:rgba(255,255,255,.08);padding:4px;border-radius:999px;border:1px solid var(--border)}
+.lang button{border:0;cursor:pointer;padding:8px 16px;border-radius:999px;font-weight:900;background:transparent;color:var(--muted);font-size:.95rem;transition:.25s}
+.lang button.active{background:linear-gradient(90deg,var(--purple),var(--pink));color:#fff;box-shadow:0 6px 20px rgba(236,72,153,.45)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 70px}
+.hero{text-align:center;padding:64px 0 34px}
+.badge{display:inline-block;padding:7px 16px;border-radius:999px;border:1px solid rgba(34,211,238,.5);color:#a5f3fc;background:rgba(34,211,238,.1);font-weight:800;font-size:.88rem;margin-bottom:20px}
+h1{font-size:clamp(2.3rem,6.5vw,4.4rem);line-height:1.05;font-weight:950}
+h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink),#f59e0b);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:220% 0}}
+.sub{max-width:780px;margin:20px auto 0;color:var(--muted);font-size:clamp(1.02rem,2.4vw,1.28rem);line-height:1.65}
+.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:950;font-size:1.05rem;transition:.25s;border:1px solid var(--border)}
+.btn:hover{transform:translateY(-3px)}
+.btn-wa{background:linear-gradient(90deg,#128c4a,var(--green));color:#fff;box-shadow:0 12px 34px rgba(37,211,102,.4)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:42px 0 8px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 12px;text-align:center}
+.stat b{display:block;font-size:1.9rem;background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-weight:700;font-size:.92rem}
+section{padding:52px 0 6px}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:950;text-align:center}
+.lead{text-align:center;color:var(--muted);max-width:800px;margin:14px auto 30px;line-height:1.7;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid var(--border);border-radius:24px;padding:26px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:rgba(236,72,153,.55);box-shadow:0 22px 44px rgba(0,0,0,.4)}
+.card .icon{font-size:2.3rem;margin-bottom:14px;display:block}
+.card h3{font-size:1.3rem;margin-bottom:9px}
+.card p{color:var(--muted);line-height:1.65}
+.card .go{display:inline-block;margin-top:16px;font-weight:900;color:#f9a8d4}
+.card .soon{display:inline-block;margin-top:16px;font-weight:800;color:#fde68a;background:rgba(245,158,11,.14);border:1px dashed rgba(245,158,11,.55);padding:7px 13px;border-radius:999px;font-size:.9rem}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.why .card{text-align:left}
+.partner{background:linear-gradient(120deg,rgba(124,58,237,.35),rgba(236,72,153,.28));border:1px solid rgba(236,72,153,.5);border-radius:30px;padding:42px 30px;text-align:center;margin-top:20px}
+.partner p{color:#e9e4ff;line-height:1.75;max-width:760px;margin:14px auto 26px;font-size:1.08rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:24px}
+.step b.num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--purple),var(--pink));font-size:1.2rem;margin-bottom:13px}
+.step p{color:var(--muted);line-height:1.65;margin-top:7px}
+footer{text-align:center;color:var(--muted);padding:54px 20px 34px;border-top:1px solid var(--border);margin-top:60px;line-height:1.8}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="globe">🌐</span> Info24News</div>
+  <nav class="lang" aria-label="Language">
+    <button id="btn-ro" class="active" onclick="setLang('ro')">🇷🇴 RO</button>
+    <button id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <span class="badge" data-i18n="badge">🤝 Parteneriate deschise</span>
+    <h1><span data-i18n="h1a">Căutăm</span> <span class="grad" data-i18n="h1b">parteneri</span></h1>
+    <p class="sub" data-i18n="sub">Noi promovăm. Tu aduci produsul, serviciul sau ideea — noi o ducem la oameni, prin aplicațiile, paginile și comunitățile Info24News. Detaliile le discutăm simplu, pe WhatsApp.</p>
+    <div class="cta">
+      <a class="btn btn-wa" href="https://cutt.ly/jePersonal" target="_blank" rel="noopener">💬 <span data-i18n="ctaWa">Discută pe WhatsApp</span></a>
+      <a class="btn btn-ghost" href="#aplicatii">📱 <span data-i18n="ctaApps">Vezi aplicațiile noastre</span></a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>6+</b><span data-i18n="st1">aplicații Android &amp; TV</span></div>
+      <div class="stat"><b>3</b><span data-i18n="st2">județe acoperite zilnic</span></div>
+      <div class="stat"><b>RO/EN</b><span data-i18n="st3">public român și străin</span></div>
+      <div class="stat"><b>24/7</b><span data-i18n="st4">știri și comunitate activă</span></div>
+    </div>
+  </div>
+
+  <section id="cine">
+    <h2 data-i18n="whoT">Cine suntem noi</h2>
+    <p class="lead" data-i18n="whoP">Suntem Info24News — o echipă mică, cu inimă mare, care construiește și promovează aplicații gratuite pentru telefon și televizor. Publicăm zilnic buletine de știri pentru Teleorman, Olt și Giurgiu, iar aplicațiile noastre ajung și la utilizatori din afara țării. Credem în lucruri simple, utile și făcute cu grijă pentru oameni: fără conturi complicate, fără promisiuni goale, cu actualizări constante și respect pentru utilizator. Dacă ai ceva bun de arătat lumii, noi te ajutăm să fii văzut.</p>
+  </section>
+
+  <section id="aplicatii">
+    <h2 data-i18n="appsT">Ce avem noi</h2>
+    <p class="lead" data-i18n="appsP">Aplicații făcute de noi, promovate de noi, folosite de oameni reali — pe telefon și pe Smart TV.</p>
+    <div class="grid">
+      <article class="card reveal"><span class="icon">▶️</span><h3>Info24News Player IPTV</h3><p data-i18n="appPlayer">Player IPTV pentru telefon și TV: liste M3U și Xtream, Live TV, filme și seriale, RO/EN, actualizări automate.</p>
+        <!-- TODO Dragos: linkul oficial Player de la Adriana se pune aici -->
+        <span class="soon" data-i18n="soonPlayer">🔗 Link oficial — în curând aici</span></article>
+      <article class="card reveal"><span class="icon">🛡️</span><h3>Info24News VPN</h3><p data-i18n="appVpn">VPN gratuit, fără cont și fără înregistrare: alegi țara și te conectezi. Hartă-glob la conectare, telefon și TV.</p></article>
+      <article class="card reveal"><span class="icon">🏠</span><h3>Info24News GPS</h3><p data-i18n="appGps">Hartă 3D, trasee și istoric cu dată și oră, căutare de sate și orașe, direcții în aplicație. Gratuit pe telefon.</p></article>
+      <article class="card reveal"><span class="icon">🔎</span><h3 data-i18n="appVerT">Verificator Liste IPTV</h3><p data-i18n="appVer">Verifici o listă IPTV în câteva secunde: verdict clar, toate detaliile listei, mesajul furnizorului și mini-player.</p></article>
+      <article class="card reveal"><span class="icon">💖</span><h3>NewsDating</h3><p data-i18n="appDating">Cunoaște oameni noi, aproape de tine: perete, Povești 24h, grupuri, forumuri, filme, muzică, LIVE și chat. 18+.</p>
+        <a class="go" href="https://newtek3.github.io/newsdating/" target="_blank" rel="noopener"><span data-i18n="visit">Vizitează pagina</span> →</a></article>
+      <article class="card reveal"><span class="icon">📺</span><h3>InfoLauncher</h3><p data-i18n="appLauncher">Launcher TV ca Projectivy, cu toate opțiunile premium gratuit: radio românesc cu RDS, postere filme/seriale, screensaver și trimitere de aplicații din telefon pe TV.</p>
+        <a class="go" href="https://newtek3.github.io/infolauncher/" target="_blank" rel="noopener"><span data-i18n="visit2">Vizitează pagina</span> →</a></article>
+    </div>
+  </section>
+
+  <section id="dece">
+    <h2 data-i18n="whyT">De ce să fii partener cu noi</h2>
+    <p class="lead" data-i18n="whyP">Promovare făcută cu suflet, în locuri unde oamenii chiar se uită.</p>
+    <div class="why">
+      <div class="card reveal"><span class="icon">📣</span><h3 data-i18n="why1T">Noi promovăm</h3><p data-i18n="why1">Pe site, în aplicații, pe paginile de prezentare și în comunitățile noastre — mesajul tău ajunge la publicul potrivit.</p></div>
+      <div class="card reveal"><span class="icon">📱</span><h3 data-i18n="why2T">Telefon + TV</h3><p data-i18n="why2">Aplicațiile noastre trăiesc pe ecranele pe care oamenii le privesc zilnic: telefonul din buzunar și televizorul din sufragerie.</p></div>
+      <div class="card reveal"><span class="icon">🌍</span><h3 data-i18n="why3T">RO + EN</h3><p data-i18n="why3">Avem și utilizatori străini, de aceea tot ce facem are RO/EN. Parteneriatul tău poate trece granița odată cu noi.</p></div>
+      <div class="card reveal"><span class="icon">🤝</span><h3 data-i18n="why4T">Corect și simplu</h3><p data-i18n="why4">Fără birocrație: vorbim omenește pe WhatsApp, stabilim detaliile și ne apucăm de treabă.</p></div>
+    </div>
+  </section>
+
+  <section id="facebook">
+    <h2 data-i18n="fbT">Comunitățile noastre</h2>
+    <p class="lead" data-i18n="fbP">Ne găsești și pe Facebook, alături de comunitățile locale și de utilizatorii aplicațiilor noastre.</p>
+    <div class="grid">
+      <!-- TODO Dragos: linkurile Facebook se pun aici -->
+      <article class="card reveal"><span class="icon">👍</span><h3>Facebook</h3><p data-i18n="fbSoon">Linkurile paginilor și grupurilor noastre de Facebook apar aici în curând.</p><span class="soon" data-i18n="soon">🔗 În curând</span></article>
+      <article class="card reveal"><span class="icon">📰</span><h3>Info24News.org</h3><p data-i18n="siteP">Buletine zilnice de știri pentru Teleorman, Olt și Giurgiu — meteo, întreruperi programate de curent și tot ce contează local.</p>
+        <a class="go" href="https://info24news.org" target="_blank" rel="noopener"><span data-i18n="visit3">Vizitează site-ul</span> →</a></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="partner reveal">
+      <h2 data-i18n="partnerT">Hai să lucrăm împreună</h2>
+      <p data-i18n="partnerP">Ai un produs, un serviciu, o aplicație sau o idee bună? Căutăm parteneri serioși, pe termen lung. Noi promovăm, tu crești. Detaliile se discută pe WhatsApp — scrie-ne și povestește-ne ce ai în minte.</p>
+      <a class="btn btn-wa" href="https://cutt.ly/jePersonal" target="_blank" rel="noopener">💬 <span data-i18n="ctaWa2">Scrie-ne pe WhatsApp</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="stepsT">Cum începem</h2>
+    <p class="lead" data-i18n="stepsP">Trei pași simpli, fără formulare complicate.</p>
+    <div class="steps">
+      <div class="step reveal"><b class="num">1</b><h3 data-i18n="step1T">Ne scrii pe WhatsApp</h3><p data-i18n="step1">Ne spui cine ești și ce vrei să promovăm împreună.</p></div>
+      <div class="step reveal"><b class="num">2</b><h3 data-i18n="step2T">Discutăm detaliile</h3><p data-i18n="step2">Stabilim unde, cum și cât promovăm — clar, dinainte.</p></div>
+      <div class="step reveal"><b class="num">3</b><h3 data-i18n="step3T">Promovarea pornește</h3><p data-i18n="step3">Mesajul tău ajunge în aplicații, pe pagini și în comunități.</p></div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="brand" style="justify-content:center;margin-bottom:8px"><span class="globe">🌐</span> Info24News</div>
+  <div data-i18n="foot">Știri • Buletine zilnice Teleorman, Olt &amp; Giurgiu — și aplicații gratuite pentru telefon și TV.</div>
+  <div><a href="https://info24news.org" target="_blank" rel="noopener" style="color:#f9a8d4;font-weight:800">info24news.org</a> · <a href="https://cutt.ly/jePersonal" target="_blank" rel="noopener" style="color:#86efac;font-weight:800">WhatsApp</a></div>
+</footer>
+
+<script>
+const T={
+ro:{}, // Romanian is the default text in the HTML
+en:{
+badge:"🤝 Partnerships open",h1a:"We are looking for",h1b:"partners",
+sub:"We promote. You bring the product, the service or the idea — we take it to people, through Info24News apps, pages and communities. Details are discussed simply, on WhatsApp.",
+ctaWa:"Chat on WhatsApp",ctaApps:"See our apps",
+st1:"Android & TV apps",st2:"counties covered daily",st3:"Romanian & foreign audience",st4:"news & active community",
+whoT:"Who we are",
+whoP:"We are Info24News — a small team with a big heart, building and promoting free apps for phone and TV. We publish daily news bulletins for Teleorman, Olt and Giurgiu counties, and our apps also reach users abroad. We believe in simple, useful things made with care for people: no complicated accounts, no empty promises, constant updates and respect for the user. If you have something good to show the world, we help you be seen.",
+appsT:"What we have",appsP:"Apps made by us, promoted by us, used by real people — on phone and Smart TV.",
+appPlayer:"IPTV player for phone and TV: M3U and Xtream lists, Live TV, movies and series, RO/EN, automatic updates.",
+soonPlayer:"🔗 Official link — coming soon here",
+appVpn:"Free VPN, no account and no registration: pick a country and connect. Globe map on connection, phone and TV.",
+appGps:"3D map, routes and history with date and time, village and city search, in-app directions. Free on phone.",
+appVerT:"IPTV List Checker",
+appVer:"Check an IPTV list in seconds: clear verdict, full list details, provider message and mini-player.",
+appDating:"Meet new people near you: wall, 24h Stories, groups, forums, movies, music, LIVE and chat. 18+.",
+visit:"Visit the page",visit2:"Visit the page",visit3:"Visit the website",
+appLauncher:"TV launcher like Projectivy, with all premium options free: Romanian radio with RDS, movie/series posters, screensaver and sending apps from phone to TV.",
+whyT:"Why partner with us",whyP:"Promotion done with heart, in places where people actually look.",
+why1T:"We promote",why1:"On the website, in the apps, on presentation pages and in our communities — your message reaches the right audience.",
+why2T:"Phone + TV",why2:"Our apps live on the screens people watch every day: the phone in their pocket and the TV in their living room.",
+why3T:"RO + EN",why3:"We also have foreign users, so everything we make has RO/EN. Your partnership can cross borders with us.",
+why4T:"Fair and simple",why4:"No bureaucracy: we talk like people on WhatsApp, agree the details and get to work.",
+fbT:"Our communities",fbP:"Find us on Facebook too, together with local communities and our app users.",
+fbSoon:"Links to our Facebook pages and groups will appear here soon.",soon:"🔗 Coming soon",
+siteP:"Daily news bulletins for Teleorman, Olt and Giurgiu — weather, planned power outages and everything that matters locally.",
+partnerT:"Let's work together",
+partnerP:"Do you have a product, a service, an app or a good idea? We are looking for serious, long-term partners. We promote, you grow. Details are discussed on WhatsApp — write to us and tell us what you have in mind.",
+ctaWa2:"Write to us on WhatsApp",
+stepsT:"How we start",stepsP:"Three simple steps, no complicated forms.",
+step1T:"You write on WhatsApp",step1:"Tell us who you are and what you want us to promote together.",
+step2T:"We discuss the details",step2:"We agree where, how and how much we promote — clearly, upfront.",
+step3T:"Promotion starts",step3:"Your message reaches the apps, the pages and the communities.",
+foot:"News • Daily bulletins Teleorman, Olt & Giurgiu — and free apps for phone and TV."
+}};
+const original={};
+document.querySelectorAll('[data-i18n]').forEach(el=>original[el.dataset.i18n]=el.innerHTML);
+function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k=el.dataset.i18n;
+    el.innerHTML=(l==='en'&&T.en[k])?T.en[k]:original[k];
+  });
+  document.getElementById('btn-ro').classList.toggle('active',l==='ro');
+  document.getElementById('btn-en').classList.toggle('active',l==='en');
+  try{localStorage.setItem('info24news-lang',l)}catch(e){}
+}
+try{const s=localStorage.getItem('info24news-lang');if(s==='en')setLang('en')}catch(e){}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
