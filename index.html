@@ -96,8 +96,10 @@ footer{text-align:center;color:var(--muted);padding:54px 20px 34px;border-top:1p
     <div class="grid">
       <article class="card reveal"><span class="icon">▶️</span><h3>Info24News Player IPTV</h3><p data-i18n="appPlayer">Player IPTV pentru telefon și TV: liste M3U și Xtream, Live TV, filme și seriale, RO/EN, actualizări automate.</p>
         <a class="go" href="https://info24news.org/info24news-player/" target="_blank" rel="noopener"><span data-i18n="visitPlayer">Vizitează pagina</span> →</a></article>
-      <article class="card reveal"><span class="icon">🛡️</span><h3>Info24News VPN</h3><p data-i18n="appVpn">VPN gratuit, fără cont și fără înregistrare: alegi țara și te conectezi. Hartă-glob la conectare, telefon și TV.</p></article>
-      <article class="card reveal"><span class="icon">🏠</span><h3>Info24News GPS</h3><p data-i18n="appGps">Hartă 3D, trasee și istoric cu dată și oră, căutare de sate și orașe, direcții în aplicație. Gratuit pe telefon.</p></article>
+      <article class="card reveal"><span class="icon">🛡️</span><h3>Info24News VPN</h3><p data-i18n="appVpn">VPN gratuit, fără cont și fără înregistrare: alegi țara și te conectezi. Hartă-glob la conectare, telefon și TV.</p>
+        <a class="go" href="https://newtek3.github.io/vpn/" target="_blank" rel="noopener"><span data-i18n="visitVpn">Vizitează pagina</span> →</a></article>
+      <article class="card reveal"><span class="icon">🏠</span><h3>Info24News GPS</h3><p data-i18n="appGps">Hartă 3D, trasee și istoric cu dată și oră, căutare de sate și orașe, direcții în aplicație. Gratuit pe telefon.</p>
+        <a class="go" href="https://newtek3.github.io/gps/" target="_blank" rel="noopener"><span data-i18n="visitGps">Vizitează pagina</span> →</a></article>
       <article class="card reveal"><span class="icon">🔎</span><h3 data-i18n="appVerT">Verificator Liste IPTV</h3><p data-i18n="appVer">Verifici o listă IPTV în câteva secunde: verdict clar, toate detaliile listei, mesajul furnizorului și mini-player.</p>
         <a class="go" href="https://info24news.org/info24news-verificator-liste-iptv-v5-gratuit/" target="_blank" rel="noopener"><span data-i18n="visitVer">Vizitează pagina</span> →</a></article>
       <article class="card reveal"><span class="icon">💖</span><h3>NewsDating</h3><p data-i18n="appDating">Cunoaște oameni noi, aproape de tine: perete, Povești 24h, grupuri, forumuri, filme, muzică, LIVE și chat. 18+.</p>
@@ -154,6 +156,35 @@ footer{text-align:center;color:var(--muted);padding:54px 20px 34px;border-top:1p
   </section>
 </div>
 
+<!-- INFO24-STATS-START -->
+<section id="info24-stats" aria-label="Statistici" style="max-width:980px;margin:34px auto 10px;padding:22px 16px;text-align:center;font-family:inherit">
+ <h2 data-ro="📊 Statistici" data-en="📊 Statistics" style="margin:0 0 16px;font-size:26px">📊 Statistici</h2>
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px">
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div id="st-visits" style="font-size:30px;font-weight:900">…</div><div data-ro="👁 Vizite pe pagină" data-en="👁 Page visits">👁 Vizite pe pagină</div></div>
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div id="st-downloads" style="font-size:30px;font-weight:900">…</div><div data-ro="⬇ Descărcări apăsate" data-en="⬇ Download clicks">⬇ Descărcări apăsate</div></div>
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">6+</div><div data-ro="📱 Aplicații" data-en="📱 Apps">📱 Aplicații</div></div>
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">3</div><div data-ro="🗺 Județe: Teleorman, Olt, Giurgiu" data-en="🗺 Counties: Teleorman, Olt, Giurgiu">🗺 Județe: Teleorman, Olt, Giurgiu</div></div>
+  <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 8px"><div style="font-size:30px;font-weight:900">RO/EN</div><div data-ro="🌐 Română / Engleză" data-en="🌐 Romanian / English">🌐 Română / Engleză</div></div>
+ </div>
+ <p data-ro="Contoarele pornesc de la zero și cresc real, la fiecare vizită și apăsare pe descărcare." data-en="Counters start from zero and grow for real, with every visit and download click." style="opacity:.75;font-size:13px;margin:12px 0 0">Contoarele pornesc de la zero și cresc real, la fiecare vizită și apăsare pe descărcare.</p>
+</section>
+<script>(function(){var slug="parteneri",ns="info24news-dragos-pages";
+function labels(){var l=(document.documentElement.lang||"ro").slice(0,2)==="en"?"en":"ro";document.querySelectorAll("#info24-stats [data-ro]").forEach(function(e){e.innerHTML=e.dataset[l]})}
+labels();new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});setInterval(labels,1500);
+function local(k,inc){try{var v=parseInt(localStorage.getItem("st-"+slug+"-"+k)||"0",10)||0;if(inc){v++;localStorage.setItem("st-"+slug+"-"+k,v)}return v}catch(e){return 0}}
+function show(id,v){var e=document.getElementById(id);if(e)e.textContent=(v==null||v<0?0:v).toLocaleString("ro-RO")}
+function api(action,key){return fetch("https://abacus.jasoncameron.dev/"+action+"/"+ns+"/"+slug+"-"+key).then(function(r){return r.json()}).then(function(j){return typeof j.value==="number"?j.value:null})}
+var counted=false;try{counted=sessionStorage.getItem("st-visit-"+slug)==="1";if(!counted)sessionStorage.setItem("st-visit-"+slug,"1")}catch(e){}
+var lv=local("visits",!counted);
+api(counted?"info":"hit","visits").then(function(v){show("st-visits",v==null?lv:Math.max(v,0))}).catch(function(){show("st-visits",lv)});
+var ld=local("downloads",false);
+api("info","downloads").then(function(v){show("st-downloads",v==null?ld:Math.max(v,0))}).catch(function(){show("st-downloads",ld)});
+document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a");if(!a)return;var h=(a.href||"").toLowerCase(),t=(a.textContent||"").toLowerCase();
+if(h.indexOf(".apk")>-1||h.indexOf("/player")>-1||h.indexOf("verificator")>-1||h.indexOf("info24news-gps")>-1||t.indexOf("descarc")>-1||t.indexOf("download")>-1){
+var n=local("downloads",true);show("st-downloads",n);
+api("hit","downloads").then(function(v){if(v!=null)show("st-downloads",v)}).catch(function(){});}},true);
+})();</script>
+<!-- INFO24-STATS-END -->
 <footer>
   <div class="brand" style="justify-content:center;margin-bottom:8px"><span class="globe">🌐</span> Info24News</div>
   <div data-i18n="foot">Știri • Buletine zilnice Teleorman, Olt &amp; Giurgiu — și aplicații gratuite pentru telefon și TV.</div>
@@ -172,7 +203,7 @@ whoT:"Who we are",
 whoP:"We are Info24News — a small team with a big heart, building and promoting free apps for phone and TV. We publish daily news bulletins for Teleorman, Olt and Giurgiu counties, and our apps also reach users abroad. We believe in simple, useful things made with care for people: no complicated accounts, no empty promises, constant updates and respect for the user. If you have something good to show the world, we help you be seen.",
 appsT:"What we have",appsP:"Apps made by us, promoted by us, used by real people — on phone and Smart TV.",
 appPlayer:"IPTV player for phone and TV: M3U and Xtream lists, Live TV, movies and series, RO/EN, automatic updates.",
-visitPlayer:"Visit the page",visitVer:"Visit the page",
+visitPlayer:"Visit the page",visitVer:"Visit the page",visitVpn:"Visit the page",visitGps:"Visit the page",
 appVpn:"Free VPN, no account and no registration: pick a country and connect. Globe map on connection, phone and TV.",
 appGps:"3D map, routes and history with date and time, village and city search, in-app directions. Free on phone.",
 appVerT:"IPTV List Checker",
