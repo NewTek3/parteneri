@@ -43,7 +43,7 @@ h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:950;text-align:center}
 .card .icon{font-size:2.3rem;margin-bottom:14px;display:block}
 .card h3{font-size:1.3rem;margin-bottom:9px}
 .card p{color:var(--muted);line-height:1.65}
-.card .ver{display:inline-block;vertical-align:middle;margin-left:8px;font-size:.72rem;font-weight:900;letter-spacing:.4px;padding:3px 9px;border-radius:999px;background:linear-gradient(90deg,rgba(124,58,237,.55),rgba(236,72,153,.55));border:1px solid rgba(236,72,153,.6);color:#fff}
+.card .ver{display:inline-block;vertical-align:middle;margin-left:8px;font-size:.86rem;white-space:nowrap;font-weight:900;letter-spacing:.4px;padding:3px 9px;border-radius:999px;background:linear-gradient(90deg,rgba(124,58,237,.55),rgba(236,72,153,.55));border:1px solid rgba(236,72,153,.6);color:#fff}
 .card .go{display:inline-block;margin-top:16px;font-weight:900;color:#f9a8d4}
 .card .soon{display:inline-block;margin-top:16px;font-weight:800;color:#fde68a;background:rgba(245,158,11,.14);border:1px dashed rgba(245,158,11,.55);padding:7px 13px;border-radius:999px;font-size:.9rem}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
@@ -104,14 +104,14 @@ footer{text-align:center;color:var(--muted);padding:54px 20px 34px;border-top:1p
     <h2 data-i18n="appsT">Ce avem noi</h2>
     <p class="lead" data-i18n="appsP">Aplicații făcute de noi, promovate de noi, folosite de oameni reali — pe telefon și pe Smart TV.</p>
     <div class="grid">
-      <article class="card reveal"><span class="icon">▶️</span><h3>Info24News Player IPTV</h3><p data-i18n="appPlayer">Player IPTV pentru telefon și TV: liste M3U și Xtream, Live TV, filme și seriale, RO/EN, actualizări automate.</p>
+      <article class="card reveal"><span class="icon">▶️</span><h3>Info24News Player IPTV <span class="ver">V6.4</span></h3><p data-i18n="appPlayer">Player IPTV V6.4 pentru telefon și TV: liste M3U și Xtream, Live TV, filme și seriale, RO/EN, actualizări automate.</p>
         <a class="go" href="https://newtek3.github.io/player/" target="_blank" rel="noopener"><span data-i18n="visitPlayer">Vizitează pagina</span> →</a></article>
       <article class="card reveal"><span class="icon">🛡️</span><h3>Info24News VPN<span class="ver">v13</span></h3><p data-i18n="appVpn">VPN gratuit, fără cont și fără înregistrare: alegi țara și te conectezi. Hartă-glob la conectare, telefon și TV.</p>
         <a class="go" href="https://newtek3.github.io/vpn/" target="_blank" rel="noopener"><span data-i18n="visitVpn">Vizitează pagina</span> →</a></article>
       <article class="card reveal"><span class="icon">🏠</span><h3>Info24News GPS<span class="ver">v20</span></h3><p data-i18n="appGps">Hartă 3D, trasee și istoric cu dată și oră, căutare de sate și orașe, direcții în aplicație. Gratuit pe telefon.</p>
         <a class="go" href="https://newtek3.github.io/gps/" target="_blank" rel="noopener"><span data-i18n="visitGps">Vizitează pagina</span> →</a></article>
-      <article class="card reveal"><span class="icon">🔎</span><h3><span data-i18n="appVerT">Verificator Liste IPTV</span><span class="ver">v5</span></h3><p data-i18n="appVer">Verifici o listă IPTV în câteva secunde: verdict clar, toate detaliile listei, mesajul furnizorului și mini-player.</p>
-        <a class="go" href="https://info24news.org/info24news-verificator-liste-iptv-v5-gratuit/" target="_blank" rel="noopener"><span data-i18n="visitVer">Vizitează pagina</span> →</a></article>
+      <article class="card reveal"><span class="icon">🔎</span><h3><span data-i18n="appVerT">Verificator Liste IPTV</span> <span class="ver">WEB</span></h3><p data-i18n="appVer">Verificator public pe site, fără descărcare: verifici o listă IPTV direct în browser, detalii exacte, panou cu verificări și țări.</p>
+        <a class="go" href="https://info24news.org/verificator.php" target="_blank" rel="noopener"><span data-i18n="visitVer">Vizitează pagina</span> →</a></article>
       <article class="card reveal"><span class="icon">💖</span><h3>NewsDating<span class="ver">v60</span></h3><p data-i18n="appDating">Cunoaște oameni noi, aproape de tine: perete, Povești 24h, grupuri, forumuri, filme, muzică, LIVE și chat. 18+. Nou în v60: volumul reparat în player, butoane mari și taste fizice; v59 atingerea pe imagine/video pornește ecranul întreg cu voce; v57 link scurt TikTok reparat, player video cu bară de progres, Seen la fiecare vizualizare și „Ce e nou” la fiecare versiune.</p>
         <a class="go" href="https://newtek3.github.io/newsdating/" target="_blank" rel="noopener"><span data-i18n="visit">Vizitează pagina</span> →</a></article>
       <article class="card reveal"><span class="icon">📺</span><h3>InfoLauncher<span class="ver">v21</span></h3><p data-i18n="appLauncher">Launcher TV ca Projectivy, cu toate opțiunile premium gratuit: radio românesc cu RDS, postere filme/seriale cu descrieri în română, viteză și reîmprospătare bandă știri în Setări, butoane 3D premium cu stil la alegere (v21), screensaver și trimitere de aplicații din telefon pe TV.</p>
@@ -251,12 +251,12 @@ st1:"Android & TV apps",st2:"counties covered daily",st3:"Romanian & foreign aud
 whoT:"Who we are",
 whoP:"We are Info24News — a small team with a big heart, building and promoting free apps for phone and TV. We publish daily news bulletins for Teleorman, Olt and Giurgiu counties, and our apps also reach users abroad. We believe in simple, useful things made with care for people: no complicated accounts, no empty promises, constant updates and respect for the user. If you have something good to show the world, we help you be seen.",
 appsT:"What we have",appsP:"Apps made by us, promoted by us, used by real people — on phone and Smart TV.",
-appPlayer:"IPTV player for phone and TV: M3U and Xtream lists, Live TV, movies and series, RO/EN, automatic updates.",
+appPlayer:"Player IPTV V6.4 for phone and TV: M3U and Xtream lists, Live TV, movies and series, RO/EN, automatic updates.",
 visitPlayer:"Visit the page",visitVer:"Visit the page",visitVpn:"Visit the page",visitGps:"Visit the page",
 appVpn:"Free VPN, no account and no registration: pick a country and connect. Globe map on connection, phone and TV.",
 appGps:"3D map, routes and history with date and time, village and city search, in-app directions. Free on phone.",
 appVerT:"IPTV List Checker",
-appVer:"Check an IPTV list in seconds: clear verdict, full list details, provider message and mini-player.",
+appVer:"Public checker on the website, no download: check an IPTV list directly in your browser, exact details, checks panel and countries.",
 appDating:"Meet new people near you: wall, 24h Stories, groups, forums, movies, music, LIVE and chat. 18+. New in v57: short TikTok link fixed, video player with progress bar, Seen on every view and What's new for each version.",
 visit:"Visit the page",visit2:"Visit the page",visit3:"Visit the website",
 appLauncher:"TV launcher like Projectivy, with all premium options free: Romanian radio with RDS, movie/series posters with Romanian descriptions, ticker speed and refresh in Settings (v20), screensaver and sending apps from phone to TV.",
